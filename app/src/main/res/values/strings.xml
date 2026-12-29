@@ -1,5 +1,5 @@
 <resources>
-    <string name="app_name">LocalTranslate</string>
+    <string name="app_name">Translate</string>
     <string name="process_text_label">Translate</string>
     <string name="share_image_label">Translate photo</string>
 </resources>
